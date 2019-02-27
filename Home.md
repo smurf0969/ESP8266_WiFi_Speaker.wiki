@@ -10,15 +10,15 @@ First ensure you have installed the necessary [dependancies](./Dependancies.md) 
  #### Settings for Uploading
 
  Before uploading the sketch ensure that the CPU Frequency and IwIP Varient are set as follows
-   - Step 1 Select the tools menu >Tools
+   - **Step 1** Select the tools menu >Tools
 
      ![alt text](./images/IDE-Steps_r1_c1.png "IDE Step 1")
 
-   - Step 2 Select CPU Frequency and set it to 160Hz >Tools>CPU Frequency>160Hz
+   - **Step 2** Select CPU Frequency and set it to 160Hz >Tools>CPU Frequency>160Hz
 
      ![alt text](./images/IDE-Steps_r2_c1.png "IDE Step 2")
 
-   - Step 3 Select the IwIP variant >Tools>IwIP Variant>(Either V1.4 or V2, but not the unstable version. V2 is quicker.)
+   - **Step 3** Select the IwIP variant >Tools>IwIP Variant>(Either V1.4 or V2, but not the unstable version. V2 is quicker.)
 
      ![alt text](./images/IDE-Steps_r3_c1.png "IDE Step 3")
 
