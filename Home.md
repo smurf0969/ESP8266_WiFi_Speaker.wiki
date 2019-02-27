@@ -7,7 +7,7 @@ You can find a quick video of the speaker in action during development on my [Yo
 First ensure you have installed the necessary [dependancies](./Dependancies.md) especially the [ESP8166 Core](https://github.com/esp8266/Arduino) which can be done through the Library Manager or by Cloning/Downloading the Library to your libraries folder.
 
  ### Arduino IDE
- #### Setting for Uploading
+ #### Settings for Uploading
 
  Before uploading the sketch ensure that the CPU Frequency and IwIP Varient are set as follows
    - Step 1 Select the tools menu >Tools
