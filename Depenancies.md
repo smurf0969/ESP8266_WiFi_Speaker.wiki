@@ -4,7 +4,7 @@
   - Arduino: 1.8.8
 
 ### Hardware Package Core Libraries
-  - ESP8266 Core [https://github.com/esp8266/Arduino](https://github.com/esp8266/Arduino)
+  - ESP8266 Core 2.4 [https://github.com/esp8266/Arduino](https://github.com/esp8266/Arduino)
     - ESP8266WiFi 1.0
     - ESP8266WebServer 1.0
     - DNSServer 1.1.0
